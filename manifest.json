@@ -1,0 +1,10 @@
+{
+  "id": "public-path-fix",
+  "name": "Public Path Fix",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.11",
+  "description": "Fix image path mapping for SSG frameworks — rewrites /-prefixed image paths to use a configurable public directory prefix so images display correctly in Obsidian",
+  "author": "xingwangzhe",
+  "authorUrl": "https://github.com/xingwangzhe",
+  "isDesktopOnly": false
+}
