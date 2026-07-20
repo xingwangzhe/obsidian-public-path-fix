@@ -1,13 +1,13 @@
 {
   "name": "obsidian-public-path-fix",
   "version": "1.0.0",
-  "description": "Obsidian 插件：为 SSG 框架修复图片路径映射",
+  "description": "Obsidian plugin that fixes image path mapping for SSG frameworks",
   "main": "main.js",
   "scripts": {
     "dev": "node esbuild.config.mjs",
     "build": "node esbuild.config.mjs production"
   },
-  "keywords": ["obsidian", "plugin", "ssg", "public-path", "image"],
+  "keywords": ["obsidian", "obsidian-plugin", "ssg", "astro", "hugo", "vitepress", "image-path", "public"],
   "author": "xingwangzhe",
   "license": "MIT",
   "devDependencies": {
